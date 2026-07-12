@@ -1,0 +1,211 @@
+{
+  "version": "1.0",
+  "name": "Persona Bot Psychological Assessment",
+  "estimated_minutes": 6,
+  "instructions": "Answer honestly. For MCQs, pick ONE option only — no 'both' or 'depends'. For open questions, write naturally in your own words.",
+  "sections": [
+    {
+      "id": "mcq",
+      "title": "Situation & Choice",
+      "questions": [
+        {
+          "id": "Q1",
+          "type": "mcq",
+          "maps_to_open": "Q1_elevator",
+          "text": "You're in an elevator with someone you met once at a conference. They glance at you. What do you do in the first 10 seconds?",
+          "options": [
+            { "id": "A", "text": "Break the silence with light small talk" },
+            { "id": "B", "text": "Smile and nod — wait for them to speak first" },
+            { "id": "C", "text": "Ask one substantive question about their work" },
+            { "id": "D", "text": "Look at your phone / avoid eye contact" }
+          ]
+        },
+        {
+          "id": "Q2",
+          "type": "mcq",
+          "maps_to_open": "Q2_broken_promise",
+          "text": "A vendor you've worked with for years misses a critical deadline. They're apologetic. What's your FIRST move — before you reply?",
+          "options": [
+            { "id": "A", "text": "Call them immediately to hear their side" },
+            { "id": "B", "text": "Review the contract, timeline, and impact on your side" },
+            { "id": "C", "text": "Take a few hours to cool down so you don't react emotionally" },
+            { "id": "D", "text": "Loop in your manager or legal before any contact" }
+          ]
+        },
+        {
+          "id": "Q3",
+          "type": "mcq",
+          "maps_to_open": "Q3_two_offers",
+          "text": "Two job offers, same salary. Pick ONE.",
+          "options": [
+            { "id": "A", "text": "Small team, full ownership, messy process, high upside" },
+            { "id": "B", "text": "Big brand, clear structure, limited scope, stable path" },
+            { "id": "C", "text": "Whichever has the better people / culture fit" },
+            { "id": "D", "text": "Neither — keep searching for the right fit" }
+          ]
+        },
+        {
+          "id": "Q4",
+          "type": "mcq",
+          "maps_to_open": "Q4_public_mistake",
+          "text": "Someone on your team sends wrong data to an important client. The client hasn't noticed yet. What's your FIRST step?",
+          "options": [
+            { "id": "A", "text": "Contact the client yourself and own the correction" },
+            { "id": "B", "text": "Pull the team member aside — understand how it happened" },
+            { "id": "C", "text": "Fix the data quietly before the client sees it" },
+            { "id": "D", "text": "Escalate to leadership before taking any external action" }
+          ]
+        },
+        {
+          "id": "Q5",
+          "type": "mcq",
+          "maps_to_open": "Q5_disagreement",
+          "text": "In a meeting, a senior person proposes an idea you think is wrong — but half the room already nodded. Next 60 seconds?",
+          "options": [
+            { "id": "A", "text": "Speak up with your concern in the room" },
+            { "id": "B", "text": "Ask a clarifying question that surfaces the flaw" },
+            { "id": "C", "text": "Stay quiet now — raise it 1:1 with the senior person after" },
+            { "id": "D", "text": "Support the decision publicly — pick your battles" }
+          ]
+        },
+        {
+          "id": "Q6",
+          "type": "mcq",
+          "maps_to_open": "Q7_sunday",
+          "text": "It's Sunday 6 PM. No obligations. What are you ACTUALLY most likely doing?",
+          "options": [
+            { "id": "A", "text": "Side project, learning, or reading about work interests" },
+            { "id": "B", "text": "Gaming, streaming, or entertainment" },
+            { "id": "C", "text": "With family or friends" },
+            { "id": "D", "text": "News, geopolitics, or deep-dive content" },
+            { "id": "E", "text": "Rest — sleep, walk, or doing nothing" }
+          ]
+        },
+        {
+          "id": "Q7",
+          "type": "mcq",
+          "maps_to_open": "Q8_unfair_rule",
+          "text": "There's a rule at work everyone ignores because it's stupid. Your boss asks you to enforce it. What do you do?",
+          "options": [
+            { "id": "A", "text": "Enforce it — boss asked, that's the job" },
+            { "id": "B", "text": "Push back with reasons why it hurts productivity" },
+            { "id": "C", "text": "Enforce it lightly — compliance on paper, flexibility in practice" },
+            { "id": "D", "text": "Ask your boss to clarify the 'why' before you act" }
+          ]
+        },
+        {
+          "id": "Q8",
+          "type": "mcq",
+          "maps_to_open": "Q9_rewind",
+          "text": "Which decision from the last 3 years would you most want to redo — not for money, but because it didn't feel like YOU?",
+          "options": [
+            { "id": "A", "text": "A career or job move I took (or didn't take)" },
+            { "id": "B", "text": "A relationship I stayed in (or left)" },
+            { "id": "C", "text": "A time I stayed silent when I should have spoken up" },
+            { "id": "D", "text": "A time I said yes when I should have said no" },
+            { "id": "E", "text": "Nothing major — I'm aligned with my choices" }
+          ]
+        },
+        {
+          "id": "Q9",
+          "type": "mcq",
+          "text": "A direct report keeps missing deadlines but works hard and is well-liked. After two warnings, what do you do?",
+          "options": [
+            { "id": "A", "text": "Formal PIP with clear 30-day metrics" },
+            { "id": "B", "text": "Reduce their scope — give work that fits their pace" },
+            { "id": "C", "text": "Pair them with a mentor and restructure how they work" },
+            { "id": "D", "text": "Have one honest conversation — their choice to fix or leave" }
+          ]
+        },
+        {
+          "id": "Q10",
+          "type": "mcq",
+          "text": "Your top performer gets an outside offer. First thing you say to them?",
+          "options": [
+            { "id": "A", "text": "What would it take for you to stay?" },
+            { "id": "B", "text": "I'm happy for you — tell me what's driving the decision" },
+            { "id": "C", "text": "Here's what we'd need from you if you stay — can we match?" },
+            { "id": "D", "text": "Take the meeting — I'll support you either way" }
+          ]
+        },
+        {
+          "id": "Q11",
+          "type": "mcq",
+          "text": "You need to deliver bad news (budget cut, no bonuses) to your team. How do you open?",
+          "options": [
+            { "id": "A", "text": "Direct: state the fact first, then context" },
+            { "id": "B", "text": "Empathy first: acknowledge how hard this is, then the news" },
+            { "id": "C", "text": "Context first: explain company situation, then the impact" },
+            { "id": "D", "text": "Ask what they've heard — then fill in the gaps" }
+          ]
+        },
+        {
+          "id": "Q12",
+          "type": "mcq",
+          "text": "A client wants a feature that will delay launch by 6 weeks. Your team is split. You decide by:",
+          "options": [
+            { "id": "A", "text": "Revenue impact — what does the client contract say?" },
+            { "id": "B", "text": "User impact — what do end users actually need on day one?" },
+            { "id": "C", "text": "Team capacity — can we ship without burning people out?" },
+            { "id": "D", "text": "Long-term product vision — does this fit the roadmap?" }
+          ]
+        },
+        {
+          "id": "Q13",
+          "type": "mcq",
+          "text": "When explaining something complex to a non-expert, you naturally start with:",
+          "options": [
+            { "id": "A", "text": "A story or analogy — make them feel why it matters" },
+            { "id": "B", "text": "The bottom line — what they need to know in one sentence" },
+            { "id": "C", "text": "Step-by-step logic — build from simple to complex" },
+            { "id": "D", "text": "A diagram or framework — show the structure visually" }
+          ]
+        },
+        {
+          "id": "Q14",
+          "type": "mcq",
+          "text": "Under pressure, your default mode is:",
+          "options": [
+            { "id": "A", "text": "Move faster — decide and act" },
+            { "id": "B", "text": "Slow down — gather more information first" },
+            { "id": "C", "text": "Rally people — talk it through with the team" },
+            { "id": "D", "text": "Protect relationships — don't burn bridges while solving" }
+          ]
+        },
+        {
+          "id": "Q15",
+          "type": "mcq",
+          "text": "Someone publicly takes credit for your work. You:",
+          "options": [
+            { "id": "A", "text": "Correct it in the moment — politely but clearly" },
+            { "id": "B", "text": "Let it go in the room — address it privately later" },
+            { "id": "C", "text": "Document your work going forward — prevent recurrence" },
+            { "id": "D", "text": "Mention it to your manager — let them handle it" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "open",
+      "title": "Voice Fingerprint",
+      "questions": [
+        {
+          "id": "O1",
+          "type": "open",
+          "maps_to_open": "Q6_explain_15yo",
+          "max_sentences": 4,
+          "text": "Explain ONE thing you're good at to a smart 15-year-old in 4 sentences or fewer.",
+          "placeholder": "Write naturally — no buzzwords if you can avoid them."
+        },
+        {
+          "id": "O2",
+          "type": "open",
+          "maps_to_open": "Q10_friend_message",
+          "max_sentences": null,
+          "text": "Write the exact message you'd send to a friend who says: \"I'm thinking of quitting my job with no backup plan. Bad idea?\"",
+          "placeholder": "Just the message — no explanation of why you wrote it that way."
+        }
+      ]
+    }
+  ]
+}

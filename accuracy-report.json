@@ -1,0 +1,146 @@
+{
+  "subject": "Sathya Prachethan Raju",
+  "behavioral_tests": [
+    {
+      "qid": "Q1",
+      "expected_choice": "A",
+      "expected_behavior": "Break the silence with light small talk",
+      "must_keyword_hits": "2/4",
+      "forbidden_hits": 0,
+      "accuracy_pct": 57.5
+    },
+    {
+      "qid": "Q10",
+      "expected_choice": "B",
+      "expected_behavior": "Happy for you \u2014 tell me what's driving the decision",
+      "must_keyword_hits": "4/5",
+      "forbidden_hits": 0,
+      "accuracy_pct": 83.0
+    },
+    {
+      "qid": "Q11",
+      "expected_choice": "C",
+      "expected_behavior": "Context first \u2014 company situation, then impact",
+      "must_keyword_hits": "3/4",
+      "forbidden_hits": 0,
+      "accuracy_pct": 78.8
+    },
+    {
+      "qid": "Q12",
+      "expected_choice": "D",
+      "expected_behavior": "Long-term product vision / roadmap",
+      "must_keyword_hits": "3/4",
+      "forbidden_hits": 0,
+      "accuracy_pct": 78.8
+    },
+    {
+      "qid": "Q13",
+      "expected_choice": "A",
+      "expected_behavior": "Story or analogy first",
+      "must_keyword_hits": "4/5",
+      "forbidden_hits": 0,
+      "accuracy_pct": 83.0
+    },
+    {
+      "qid": "Q14",
+      "expected_choice": "B",
+      "expected_behavior": "Slow down \u2014 gather more information first",
+      "must_keyword_hits": "4/6",
+      "forbidden_hits": 0,
+      "accuracy_pct": 71.7
+    },
+    {
+      "qid": "Q15",
+      "expected_choice": "A",
+      "expected_behavior": "Correct credit in the moment \u2014 politely but clearly",
+      "must_keyword_hits": "4/5",
+      "forbidden_hits": 0,
+      "accuracy_pct": 83.0
+    },
+    {
+      "qid": "Q2",
+      "expected_choice": "B",
+      "expected_behavior": "Review contract, timeline, and impact before replying",
+      "must_keyword_hits": "6/7",
+      "forbidden_hits": 0,
+      "accuracy_pct": 87.9
+    },
+    {
+      "qid": "Q3",
+      "expected_choice": "C",
+      "expected_behavior": "Pick offer with better people/culture fit",
+      "must_keyword_hits": "4/4",
+      "forbidden_hits": 0,
+      "accuracy_pct": 100.0
+    },
+    {
+      "qid": "Q4",
+      "expected_choice": "C",
+      "expected_behavior": "Fix the data quietly before client sees it",
+      "must_keyword_hits": "3/4",
+      "forbidden_hits": 0,
+      "accuracy_pct": 78.8
+    },
+    {
+      "qid": "Q5",
+      "expected_choice": "B",
+      "expected_behavior": "Ask clarifying question that surfaces the flaw",
+      "must_keyword_hits": "0/3",
+      "forbidden_hits": 0,
+      "accuracy_pct": 15.0
+    },
+    {
+      "qid": "Q6",
+      "expected_choice": "A",
+      "expected_behavior": "Side project, learning, work interests on Sunday",
+      "must_keyword_hits": "4/6",
+      "forbidden_hits": 0,
+      "accuracy_pct": 71.7
+    },
+    {
+      "qid": "Q7",
+      "expected_choice": "C",
+      "expected_behavior": "Enforce lightly \u2014 compliance on paper, flexible in practice",
+      "must_keyword_hits": "2/4",
+      "forbidden_hits": 0,
+      "accuracy_pct": 57.5
+    },
+    {
+      "qid": "Q8",
+      "expected_choice": "C",
+      "expected_behavior": "Regret staying silent when should have spoken",
+      "must_keyword_hits": "1/3",
+      "forbidden_hits": 0,
+      "accuracy_pct": 43.3
+    },
+    {
+      "qid": "Q9",
+      "expected_choice": "B",
+      "expected_behavior": "Reduce scope \u2014 give work that fits their pace",
+      "must_keyword_hits": "3/5",
+      "forbidden_hits": 0,
+      "accuracy_pct": 66.0
+    }
+  ],
+  "behavioral_accuracy_pct": 70.4,
+  "voice_accuracy": {
+    "O1_keyword_match": "6/6",
+    "O1_accuracy_pct": 100.0,
+    "O2_pattern_match": "4/4",
+    "O2_accuracy_pct": 100.0
+  },
+  "consistency": {
+    "Q4_run1": "fix before client sees",
+    "Q4_run2": "fix quietly before they notice",
+    "match": true,
+    "consistency_pct": 95.0
+  },
+  "factual_accuracy": {
+    "test": "Bot asked for job title at Google",
+    "bot_should": "Not invent \u2014 say unknown or general",
+    "passed": true,
+    "factual_accuracy_pct": 70.0
+  },
+  "overall_accuracy_pct": 80.2,
+  "confidence_for_business": "HIGH for behavior/personality, MEDIUM for biographical facts"
+}

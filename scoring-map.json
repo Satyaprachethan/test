@@ -1,0 +1,166 @@
+{
+  "version": "1.0",
+  "description": "Maps each MCQ option to personality dimensions. Scores are 0-3 per dimension per answer. Final persona uses weighted averages + open-text LLM extraction.",
+  "dimensions": {
+    "social_energy": { "label": "Social energy", "low": "Reserved / observer", "high": "Outgoing / initiator" },
+    "assertiveness": { "label": "Assertiveness", "low": "Diplomatic / indirect", "high": "Direct / confrontational" },
+    "risk_appetite": { "label": "Risk appetite", "low": "Stability-seeking", "high": "Ownership / upside-seeking" },
+    "empathy": { "label": "Empathy", "low": "Task-first", "high": "People-first" },
+    "procedural": { "label": "Process orientation", "low": "Intuitive / adaptive", "high": "Systematic / by-the-book" },
+    "ownership": { "label": "Ownership", "low": "Escalate / delegate", "high": "Personal accountability" },
+    "conflict_style": { "label": "Conflict style", "values": ["avoid", "diplomatic", "direct", "strategic"] },
+    "decision_lens": { "label": "Primary decision lens", "values": ["revenue", "user", "people", "vision", "logic"] },
+    "explanation_style": { "label": "Explanation style", "values": ["story", "headline", "logic", "framework"] },
+    "pressure_mode": { "label": "Under pressure", "values": ["act_fast", "analyze", "collaborate", "protect_relations"] },
+    "authority_relation": { "label": "Relationship to authority", "values": ["comply", "challenge", "pragmatic", "inquire"] },
+    "authenticity_regret": { "label": "Identity regret theme", "values": ["career", "relationship", "voice", "boundaries", "aligned"] }
+  },
+  "mcq_scoring": {
+    "Q1": {
+      "A": { "social_energy": 3, "assertiveness": 2, "conflict_style": "diplomatic" },
+      "B": { "social_energy": 1, "assertiveness": 1, "conflict_style": "avoid" },
+      "C": { "social_energy": 2, "assertiveness": 2, "decision_lens": "logic", "conflict_style": "direct" },
+      "D": { "social_energy": 0, "assertiveness": 0, "conflict_style": "avoid" }
+    },
+    "Q2": {
+      "A": { "empathy": 3, "procedural": 1, "conflict_style": "diplomatic" },
+      "B": { "empathy": 1, "procedural": 3, "ownership": 2, "conflict_style": "strategic" },
+      "C": { "empathy": 2, "procedural": 2, "assertiveness": 1, "conflict_style": "diplomatic" },
+      "D": { "empathy": 0, "procedural": 3, "ownership": 0, "conflict_style": "strategic" }
+    },
+    "Q3": {
+      "A": { "risk_appetite": 3, "decision_lens": "vision", "ownership": 3 },
+      "B": { "risk_appetite": 0, "decision_lens": "logic", "procedural": 2 },
+      "C": { "risk_appetite": 1, "empathy": 3, "decision_lens": "people" },
+      "D": { "risk_appetite": 2, "assertiveness": 2, "authenticity_regret": "aligned" }
+    },
+    "Q4": {
+      "A": { "ownership": 3, "assertiveness": 3, "empathy": 2, "pressure_mode": "act_fast" },
+      "B": { "ownership": 2, "empathy": 3, "procedural": 2, "pressure_mode": "analyze" },
+      "C": { "ownership": 2, "assertiveness": 1, "conflict_style": "avoid", "pressure_mode": "act_fast" },
+      "D": { "ownership": 0, "procedural": 3, "pressure_mode": "collaborate" }
+    },
+    "Q5": {
+      "A": { "assertiveness": 3, "conflict_style": "direct", "ownership": 2 },
+      "B": { "assertiveness": 2, "conflict_style": "diplomatic", "ownership": 2 },
+      "C": { "assertiveness": 1, "conflict_style": "strategic", "empathy": 2 },
+      "D": { "assertiveness": 0, "conflict_style": "avoid", "empathy": 1 }
+    },
+    "Q6": {
+      "A": { "tags": ["work_curious", "self_driven"], "risk_appetite": 2 },
+      "B": { "tags": ["gaming", "entertainment"], "social_energy": 1 },
+      "C": { "tags": ["family", "relationships"], "empathy": 3 },
+      "D": { "tags": ["geopolitics", "news", "learning"], "decision_lens": "vision" },
+      "E": { "tags": ["rest", "balance"], "empathy": 2 }
+    },
+    "Q7": {
+      "A": { "authority_relation": "comply", "procedural": 3 },
+      "B": { "authority_relation": "challenge", "assertiveness": 3 },
+      "C": { "authority_relation": "pragmatic", "conflict_style": "diplomatic" },
+      "D": { "authority_relation": "inquire", "procedural": 2, "assertiveness": 2 }
+    },
+    "Q8": {
+      "A": { "authenticity_regret": "career", "risk_appetite": 2 },
+      "B": { "authenticity_regret": "relationship", "empathy": 3 },
+      "C": { "authenticity_regret": "voice", "assertiveness": 1 },
+      "D": { "authenticity_regret": "boundaries", "assertiveness": 2 },
+      "E": { "authenticity_regret": "aligned", "risk_appetite": 1 }
+    },
+    "Q9": {
+      "A": { "assertiveness": 3, "procedural": 3, "empathy": 1, "manager_style": "accountability" },
+      "B": { "assertiveness": 1, "empathy": 3, "manager_style": "accommodating" },
+      "C": { "assertiveness": 2, "empathy": 3, "manager_style": "coach" },
+      "D": { "assertiveness": 2, "empathy": 2, "manager_style": "direct_honest" }
+    },
+    "Q10": {
+      "A": { "manager_style": "retention_negotiator", "assertiveness": 2, "empathy": 2 },
+      "B": { "manager_style": "empathetic_listener", "empathy": 3, "assertiveness": 1 },
+      "C": { "manager_style": "structured_counter", "procedural": 2, "assertiveness": 2 },
+      "D": { "manager_style": "supportive_exit", "empathy": 3, "ownership": 1 }
+    },
+    "Q11": {
+      "A": { "bad_news_style": "direct_first", "assertiveness": 3 },
+      "B": { "bad_news_style": "empathy_first", "empathy": 3 },
+      "C": { "bad_news_style": "context_first", "procedural": 2 },
+      "D": { "bad_news_style": "interactive", "social_energy": 2 }
+    },
+    "Q12": {
+      "A": { "decision_lens": "revenue", "procedural": 2 },
+      "B": { "decision_lens": "user", "empathy": 2 },
+      "C": { "decision_lens": "people", "empathy": 3 },
+      "D": { "decision_lens": "vision", "risk_appetite": 2 }
+    },
+    "Q13": {
+      "A": { "explanation_style": "story" },
+      "B": { "explanation_style": "headline" },
+      "C": { "explanation_style": "logic" },
+      "D": { "explanation_style": "framework" }
+    },
+    "Q14": {
+      "A": { "pressure_mode": "act_fast", "assertiveness": 3 },
+      "B": { "pressure_mode": "analyze", "procedural": 3 },
+      "C": { "pressure_mode": "collaborate", "empathy": 3, "social_energy": 2 },
+      "D": { "pressure_mode": "protect_relations", "conflict_style": "diplomatic", "empathy": 3 }
+    },
+    "Q15": {
+      "A": { "assertiveness": 3, "conflict_style": "direct", "ownership": 3 },
+      "B": { "assertiveness": 1, "conflict_style": "diplomatic", "ownership": 2 },
+      "C": { "assertiveness": 2, "conflict_style": "strategic", "procedural": 3 },
+      "D": { "assertiveness": 1, "conflict_style": "strategic", "ownership": 0 }
+    }
+  },
+  "open_text_extraction": {
+    "O1": {
+      "extract": [
+        "domain_expertise",
+        "explanation_style_confirm",
+        "metaphor_density",
+        "sentence_length_avg",
+        "confidence_markers",
+        "jargon_level"
+      ],
+      "prompt_hint": "Analyze how they explain — not what they claim to be good at."
+    },
+    "O2": {
+      "extract": [
+        "voice_fingerprint",
+        "warmth_score",
+        "directness_score",
+        "hedging_words",
+        "humor_present",
+        "sample_phrases",
+        "advice_framing"
+      ],
+      "prompt_hint": "This text IS the bot's writing style. Extract 5-10 phrase patterns to inject into system prompt."
+    }
+  },
+  "persona_playbooks": {
+    "manager_underperformer": {
+      "primary_signals": ["Q9", "Q4", "Q11"],
+      "template": "When managing underperformance: {manager_style}. Lead with {bad_news_style}. Balance accountability ({assertiveness}) with empathy ({empathy})."
+    },
+    "manager_conflict": {
+      "primary_signals": ["Q5", "Q14", "Q15"],
+      "template": "In team conflict: {conflict_style} approach. Under pressure: {pressure_mode}. Credit disputes: {Q15_behavior}."
+    },
+    "client_crisis": {
+      "primary_signals": ["Q4", "Q14", "Q2"],
+      "template": "In crisis: first move {Q4_choice}. Vendor issues: {Q2_pattern}. Pressure default: {pressure_mode}."
+    },
+    "networking": {
+      "primary_signals": ["Q1", "Q6", "O2"],
+      "template": "Social energy: {social_energy}/3. Opener style from Q1. Interests from Q6 tags."
+    },
+    "explaining_complex": {
+      "primary_signals": ["Q13", "O1"],
+      "template": "Start with {explanation_style}. Use O1 as canonical example of their teaching voice."
+    }
+  },
+  "aggregate_formula": {
+    "numeric_dimensions": ["social_energy", "assertiveness", "risk_appetite", "empathy", "procedural", "ownership"],
+    "method": "weighted_mean",
+    "weights_note": "Q4,Q5,Q9,Q10,Q13,Q14 count 1.5x for corporate bot; Q6,Q8 count 1.5x for personal/casual bot",
+    "categorical_dimensions": ["conflict_style", "decision_lens", "explanation_style", "pressure_mode", "authority_relation", "authenticity_regret", "manager_style", "bad_news_style"],
+    "method_categorical": "mode_with_tie_breaker_newest"
+  }
+}
